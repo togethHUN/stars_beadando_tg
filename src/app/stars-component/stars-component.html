@@ -1,0 +1,54 @@
+<h2 class="mb-3">Csillagok adatai</h2>
+
+<!-- Új csillag felvétele (Create) -->
+<div class="card mb-4">
+  <div class="card-header bg-primary text-white">Új csillag hozzáadása</div>
+  <div class="card-body">
+    <form (ngSubmit)="addStar()" class="row g-3">
+      <div class="col-md-3">
+        <label for="name">Név</label>
+        <input id="name" type="text" class="form-control" [(ngModel)]="newStar.name" name="name" required>
+      </div>
+      <div class="col-md-2">
+        <label for="magnitude">Fényesség (mag)</label>
+        <input id="magnitude" type="number" step="0.01" class="form-control" [(ngModel)]="newStar.magnitude" name="magnitude" required>
+      </div>
+      <div class="col-md-2">
+        <label for="distance">Távolság (fényév)</label>
+        <input id="distance" type="number" step="0.01" class="form-control" [(ngModel)]="newStar.distance" name="distance" required>
+      </div>
+      <div class="col-md-3">
+        <label for="spectrum">Színképosztály</label>
+        <input id="spectrum" type="text" class="form-control" [(ngModel)]="newStar.spectrum" name="spectrum" required>
+      </div>
+      <div class="col-md-2 d-flex align-items-end">
+        <button type="submit" class="btn btn-success w-100">Hozzáadás</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Táblázat -->
+<table class="table table-striped table-hover table-bordered"
+       style="--bs-table-striped-bg: #fbece7; --bs-table-hover-bg: #f5d8ce; --bs-table-border-color: #e8c3b7;">
+  <thead>
+    <tr>
+      <th style="background-color: #c83e1d; color: #ffffff;">#</th>
+      <th style="background-color: #c83e1d; color: #ffffff;">Név</th>
+      <th style="background-color: #c83e1d; color: #ffffff;">Fényesség</th>
+      <th style="background-color: #c83e1d; color: #ffffff;">Távolság (fényév)</th>
+      <th style="background-color: #c83e1d; color: #ffffff;">Színképosztály</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (star of stars(); track star.id) {
+      <tr>
+        <td>{{ star.id }}</td>
+        <td>{{ star.name }}</td>
+        <td>{{ star.magnitude }}</td>
+        <td>{{ star.distance }}</td>
+        <td>{{ star.spectrum }}</td>
+      </tr>
+    }
+  </tbody>
+</table>

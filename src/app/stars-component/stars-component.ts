@@ -1,4 +1,18 @@
-import { Component, OnInit, inject, signal } from '@angular/core'; // <-- signal import
+/*
+* File: stars-component.ts
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft II/N
+* Date: 2026-12-20
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
+
+
+import { Component, OnInit, inject, signal } from '@angular/core'; 
 import { CommonModule } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { StarService, Star } from '../shared/star-service';

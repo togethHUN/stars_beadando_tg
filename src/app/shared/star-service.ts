@@ -1,3 +1,17 @@
+/*
+* File: star-service.ts
+* Author: Tóth Gergely
+* Copyright: 2026, Tóth Gergely
+* Group: Szoft II/N
+* Date: 2026-12-20
+* Github: https://github.com/togethHUN/
+* Licenc: MIT
+*/
+
+
+
+
+
 import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { Observable } from 'rxjs';
